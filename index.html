@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Jishu Sharma</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Over 15 years of finding where software breaks. Now I build and test my own products with AI. My work and my life on one page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light;--deep:#0a2560;--ink:#101a33;--soft:#4d5a78;--pink:#ffd3d6;--rose:#c2325a}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Golos Text","Segoe UI",system-ui,sans-serif}
+img{max-width:100%;height:auto;display:block}h1,h2,h3,p{margin:0}a{color:inherit}a:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.band{padding:clamp(40px,6vw,84px) max(5vw,20px)}.in{max-width:1080px;margin:auto}
+header{min-height:min(74vh,680px);display:flex;align-items:flex-end;color:#fff;background:var(--deep) url(neva.jpg) 72% 30%/cover}
+header .in{width:100%;margin:0 auto}h1{font-size:clamp(44px,9vw,92px);line-height:1;font-weight:800;letter-spacing:-.02em}
+header p{font-size:clamp(19px,2.6vw,26px);line-height:1.35;max-width:24em;margin-top:16px}
+h2{font-size:clamp(30px,4.4vw,46px);line-height:1.08;font-weight:800;letter-spacing:-.01em}
+.me{display:grid;grid-template-columns:200px 1fr;gap:clamp(24px,5vw,64px);align-items:center}.me p+p{margin-top:14px}.me p:first-child{font-size:clamp(20px,2.4vw,25px);line-height:1.4}
+figure{margin:0}figure img{border-radius:50%;width:100%}
+.work{background:var(--deep);color:#fff}.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:8px 48px;padding:30px 0;border-top:1px solid #ffffff40}
+.work h2{margin-bottom:34px}.num{font-size:clamp(40px,6vw,68px);line-height:1;font-weight:800;color:var(--pink)}.num small{display:block;font-size:16px;font-weight:400;line-height:1.4;color:#fff;margin-top:8px}
+h3{font-size:21px;font-weight:600}.row p{margin-top:6px;max-width:38em}.row a{display:inline-block;padding:10px 0;color:var(--pink)}
+.road{background:var(--pink)}ol{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}li b{display:block;font-size:21px}li span{color:#5b2438;font-size:15px}li p{margin-top:6px;font-size:16px;line-height:1.5}
+.life{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}.life p{margin-top:16px}
+footer{background:var(--deep);color:#fff}footer a{display:inline-block;background:#fff;color:var(--deep);font-weight:600;text-decoration:none;padding:13px 26px;border-radius:4px;margin:0 10px 0 0}footer a:hover{background:var(--pink)}
+@media(max-width:760px){.life,.row{grid-template-columns:1fr}ol{grid-template-columns:1fr 1fr}.me{grid-template-columns:110px 1fr;align-items:start}.me p:nth-child(n+2){grid-column:1/-1}}
+@media(max-width:430px){.me{grid-template-columns:1fr}.me img{width:150px}ol{grid-template-columns:1fr}}
+</style></head><body>
+<header class="band"><div class="in"><h1>Jishu Sharma</h1><p>I find where software breaks, before the user does. Now I do it for things made with AI.</p></div></header>
+
+<section class="band"><div class="in me"><figure><img src="jishu.jpg" width="466" height="466" alt="Jishu Sharma, smiling calmly"></figure>
+<div><p>I am a mechanical engineer who became a software tester, then a test architect.</p><p>Today AI writes most of my code. I decide what is worth building, write down what "good" means, and test whether the result can be trusted. If it can't, I say so.</p></div></div></section>
+
+<section class="band work"><div class="in"><h2>What I made, and what happened</h2>
+<div class="row"><p class="num">0 of 51<small>trading rules passed my test</small></p><div><h3>MTS, a trading research system</h3><p>I built it to tell me the truth, and it does. It runs on a test network only, with no real money. AI agents build it under my direction, and every change has to pass the checks first.</p><a href="https://github.com/jishusharma/mts-overview">See how it works</a></div></div>
+<div class="row"><p class="num">40 min<small>instead of 7 to 8 hours</small></p><div><h3>A test run for a publishing platform</h3><p>At E-ngineers in St Petersburg I was the first QA engineer. I redesigned how the tests run in parallel, so the team had its answer within the hour.</p></div></div>
+<div class="row"><p class="num">26 of 36<small>test cases right with simple rules. The AI is not scored yet</small></p><div><h3>failure-triage-evals</h3><p>When an AI explains why a test failed, how do you know it is right? This is a test set and a gate the AI has to pass before anyone trusts it.</p><a href="https://github.com/jishusharma/failure-triage-evals">Look inside</a></div></div>
+</div></section>
+
+<section class="band road"><div class="in"><h2>The road so far</h2><ol>
+<li><b>Bangalore</b><span>2003 to 2013</span><p>Mechanical engineering, then software testing from 2007.</p></li>
+<li><b>St Petersburg</b><span>2013 to 2023</span><p>Arrived without a job or the language. Found one and learned the other.</p></li>
+<li><b>Stockholm and Tallinn</b><span>on site with clients</span><p>Testing telephone, web and logistics systems.</p></li>
+<li><b>India</b><span>2023 to today</span><p>Home again. Building my own products, and making animated films with AI.</p></li></ol></div></section>
+
+<section class="band"><div class="in life"><img src="canal.jpg" alt="A canal in St Petersburg under a pink evening sky"><div><h2>The part called life</h2>
+<p>I lived two months at Shantikunj, the ashram in Haridwar. For the Ashwamedha Yagya in Navi Mumbai I lived in a tent for a month, tested the registration apps, cleaned floors and washed dishes.</p>
+<p>Then I travelled south with a backpack, down to Kanyakumari and Rameswaram.</p>
+<p>I teach yoga and meditation to hostel students for free, and we talk about life.</p>
+<p>AI is made from our thoughts, so it is a part of humanity. What matters is the attitude we bring to it.</p></div></div></section>
+
+<footer class="band"><div class="in"><a href="https://www.linkedin.com/in/jishu-sharma-016a8917">LinkedIn</a><a href="https://github.com/jishusharma">GitHub</a></div></footer>
+</body></html>
